@@ -85,4 +85,4 @@ if you wish to organise your traits.
 Your script should return an `IFn`, such as with the [`fn` macro](https://clojuredocs.org/clojure.core/fn).
 The function is expected to take two parameters: `evt` and `data`, where `evt` is the name of the event, and `data` is the data serialized from `<data>`, which may be a map, array, or any json primitive (but never `null`/`nil`). Your function is expected to return an `IFn`, or `nil` itself, which will be called with a different set of parameters depending on the event.
 
-A list of events can be found [here](https://github.com/eutropius225/Tetraits/blob/master/src/main/java/eutros/tetraits/handler/TraitHandler.java#L31).
+A list of events can be found [here](https://github.com/eutropius225/Tetraits/blob/master/src/main/java/eutros/tetraits/handler/TraitHandler.java).
