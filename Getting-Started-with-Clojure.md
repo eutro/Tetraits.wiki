@@ -123,4 +123,4 @@ It is encouraged that you look at other mods (a lot of them are open source) whe
 Be careful, however. Minecraft is obfuscated, and the names of Minecraft objects will be different at runtime than when in the dev env.
 It is encouraged that you use the helpers found in the [`TetraitsAPI`](https://github.com/eutropius225/Tetraits/tree/master/src/main/java/TetraitsAPI) package. If you find something is lacking, feel free to make an issue or a pull request.
 
-If you're looking for examples in this context, look no further than [the scripts within these folders](https://github.com/eutropius225/Tetraits/tree/master/src/main/resources/builtin), which will be copied to a `tetraits` folder in your game directory when first run.
+If you're looking for examples in this context, look no further than [the scripts within these folders](https://github.com/eutropius225/Tetraits/tree/master/src/main/resources/tetraits/builtin), which will be copied to a `tetraits` folder in your game directory when first run.
