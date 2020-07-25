@@ -98,4 +98,4 @@ Your function is expected to return an `IFn`, or `nil` itself, which will be cal
 A list of events can be found [here](https://github.com/eutropius225/Tetraits/blob/master/src/main/java/eutros/tetraits/handler/TraitHandler.java),
 which also details the parameters each event takes.
 
-The builtin traits can be found [here](https://github.com/eutropius225/Tetraits/tree/master/src/main/resources/builtin/traits/), for reference.
+The builtin traits can be found [here](https://github.com/eutropius225/Tetraits/tree/master/src/main/resources/tetraits/builtin/traits/), for reference.
