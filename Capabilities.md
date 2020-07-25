@@ -119,4 +119,4 @@ The easiest way to do this, if the expected return type is an interface, is to u
 If the expected return type is *not* just an interface, then you may wish to use the
 [`proxy`](https://clojuredocs.org/clojure.core/proxy) macro instead.
 
-The builtin capabilities can be found [here](https://github.com/eutropius225/Tetraits/tree/master/src/main/resources/builtin/capabilities/), for reference.
+The builtin capabilities can be found [here](https://github.com/eutropius225/Tetraits/tree/master/src/main/resources/tetraits/builtin/capabilities/), for reference.
