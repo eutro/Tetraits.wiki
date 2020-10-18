@@ -75,7 +75,7 @@ and can even be the results or parameters of other functions too.
   (mystery-operator 2 2)) ; either 0 or 4
 ```
 
-You can define your own functions with [`fn`](https://clojuredocs.org/clojure.core/fn). `defn <name> ...` is equivalent to `def <name> fn ...`.
+You can define your own functions with [`fn`](https://clojuredocs.org/clojure.core/fn). `(defn <name> ...)` is equivalent to `(def <name> (fn <name> ...))`.
 
 ```clj
 (defn square [x]
@@ -108,19 +108,18 @@ Note that `fn` and `let` also do the same.
 [**Java interop**](https://clojure.org/reference/java_interop)
 
 Clojure, like Java, runs on the JVM. Clojure is able to access and work with Java objects.
-It's even possible to write a mod in Clojure, if you so wish, but that is beside the point.
 
 See the [official reference](https://clojure.org/reference/java_interop) for how this works.
 
 ---
 
 When working with Tetraits, the easiest way to see what methods and members are available is with an
-IDE. My personal choice is [IntelliJ IDEA](https://www.jetbrains.com/idea/), with the [Clojure-Kit](https://plugins.jetbrains.com/plugin/8636-clojure-kit) plugin, but you may find success with a number of different IDEs. Clone or download this repository, then open the folder in your IDE.
+IDE. My personal choice is [IntelliJ IDEA](https://www.jetbrains.com/idea/), with the [Curive](https://cursive-ide.com/) plugin, but you may find success with a number of different IDEs. Clone or download this repository, then open the folder in your IDE.
 Import it as a Gradle project, and after a bit of time, all the (mapped) Minecraft classes will become available, letting you see what classes there are, and what they do.
 
 It is encouraged that you look at other mods (a lot of them are open source) when you're trying to implement some kind of functionality.
 
 Be careful, however. Minecraft is obfuscated, and the names of Minecraft objects will be different at runtime than when in the dev env.
-It is encouraged that you use the helpers found in the [`TetraitsAPI`](https://github.com/eutropius225/Tetraits/tree/master/src/main/java/TetraitsAPI) package. If you find something is lacking, feel free to make an issue or a pull request.
+It is encouraged that you use the helpers found in the [`TetraitsAPI`](https://github.com/eutropius225/Tetraits/tree/master/src/main/java/eutros/tetraits/clojure_api) package. If you find something is lacking, feel free to make an issue or a pull request.
 
 If you're looking for examples in this context, look no further than [the scripts within these folders](https://github.com/eutropius225/Tetraits/tree/master/src/main/resources/tetraits/builtin), which will be copied to a `tetraits` folder in your game directory when first run.
